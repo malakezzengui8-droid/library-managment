@@ -1,0 +1,36 @@
+.container {
+  min-height: calc(100vh - 80px);
+  background: #f6f7fb;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 50px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  padding: 45px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.card h1 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.card p {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 18px;
+}

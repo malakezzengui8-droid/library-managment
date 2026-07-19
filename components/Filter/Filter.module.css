@@ -1,0 +1,26 @@
+.container{
+display:flex;
+align-items:center;
+gap:16px;
+}
+
+.container span{
+font-weight:500;
+color:#4b5563;
+}
+
+.container select{
+width:220px;
+height:56px;
+
+padding:0 18px;
+
+border:1px solid #d1d5db;
+border-radius:10px;
+
+font-size:15px;
+
+background:white;
+outline:none;
+cursor:pointer;
+}
